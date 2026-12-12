@@ -31,7 +31,7 @@ public class LeadCounterClient implements ClientModInitializer {
         if (!CONFIG.enabled || client.world == null || client.player == null) return 0;
         int n = 0;
         for (Entity entity : client.world.getEntities()) {
-            if (entity instanceof MobEntity mob && mob.getHoldingEntity() == client.player) {
+            if (entity instanceof MobEntity mob && mob.getLeashHolder() == client.player) {
                 n++;
             }
         }
