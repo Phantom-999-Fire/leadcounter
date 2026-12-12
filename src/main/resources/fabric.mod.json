@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "leadcounter",
+  "version": "${version}",
+  "name": "Lead Counter",
+  "description": "Zeigt, wie viele Mobs gerade an deinen Leinen haengen.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [ "com.leadcounter.LeadCounterClient" ],
+    "modmenu": [ "com.leadcounter.ModMenuIntegration" ]
+  },
+  "mixins": [ "leadcounter.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
